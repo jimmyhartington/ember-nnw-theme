@@ -7,9 +7,9 @@
 	<key>Name</key>
 	<string>Ember - No drop cap</string>
 	<key>CreatorHomePage</key>
-	<string>https://ember.marquard.org</string>
+	<string>https://github.com/jimmyhartington/ember-nnw-theme</string>
 	<key>CreatorName</key>
-	<string>Dave Marquard</string>
+	<string>Dave Marquard (modified by jimmyhartington)</string>
 	<key>Version</key>
 	<integer>25</integer>
 	<key>CFBundleShortVersionString</key>
