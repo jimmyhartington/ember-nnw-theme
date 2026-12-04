@@ -1,8 +1,15 @@
+> **Fork notice.** This is a fork of [dave-atx/ember-nnw-theme](https://github.com/dave-atx/ember-nnw-theme)
+> by Dave Marquard, who remains the author. [jimmyhartington](https://github.com/jimmyhartington)
+> is a contributor. The only design change is that **there is no drop cap**. The bundle is
+> renamed `Ember - No drop cap` (with its own `ThemeIdentifier`) so it installs next to the original
+> Ember. Everything else, and the [Apache License 2.0](LICENSE), is unchanged. The install
+> links and site below belong to the original project and install the original Ember.
+
 <!-- nnw-theme-identity:start -->
-# Ember — a NetNewsWire theme
+# Ember - No drop cap — a NetNewsWire theme
 
 A warm, editorial theme for [NetNewsWire](https://netnewswire.com) using Apple system
-fonts with a vermilion accent, big headline type, a drop cap, serif-italic captions,
+fonts with a vermilion accent, big headline type, serif-italic captions,
 and full-bleed images. Designed for **macOS, iOS, and iPadOS**, with first-class light
 and dark modes.
 
@@ -26,13 +33,13 @@ and tap **Install in NetNewsWire**. NetNewsWire opens and offers to add Ember.
 - **macOS** — unzip and double-click `Ember.nnwtheme`; confirm the install.
 - **iOS / iPadOS** — open the `.zip` and share it to NetNewsWire.
 
-Then choose **Ember** as your article theme in NetNewsWire's settings.
+Then choose **Ember - No drop cap** as your article theme in NetNewsWire's settings.
 
 ## Features
 
 - **Apple system fonts** (SF Pro) throughout — nothing to download, crisp at every size.
 - **Warm vermilion accent** that shifts to a lighter coral in dark mode for legibility.
-- **Drop cap** on the opening paragraph and a confident headline scale.
+- **A confident headline scale** (this fork has no drop cap).
 - **Flagged section headings** — a short accent bar marks each `<h2>`/`<h3>`.
 - **Prominent pull-quotes** with a tinted panel and accent rule.
 - **Full-bleed images** that span the column edge-to-edge, captions kept inset.
@@ -67,7 +74,7 @@ An `.nnwtheme` bundle is three files. NetNewsWire always loads its own `core.css
 first, then a theme's `stylesheet.css` (which fully replaces the default stylesheet).
 
 ```
-Ember.nnwtheme/
+Ember - No drop cap.nnwtheme/
 ├── Info.plist       theme name, identifier, author, version
 ├── template.html    the article scaffold, plus the inline footnote adapter
 └── stylesheet.css   the theme (self-contained; replaces the default)
@@ -109,11 +116,11 @@ update in this repository.
 2. In GitHub, run **Actions → Publish theme** with the new tag (for example, `v2.3`).
 
 The workflow checks the theme, refuses a reused tag or a version that did not
-increase, attaches `Ember.nnwtheme.zip`, and writes the release notes from the commits
+increase, attaches `Ember - No drop cap.nnwtheme.zip`, and writes the release notes from the commits
 since the last tag with [git-cliff](https://git-cliff.org). The install links always
 point at `releases/latest`, so they pick up the newest release automatically.
 
 ## License
 
-[Apache License 2.0](LICENSE) © 2026 Dave Marquard.
+[Apache License 2.0](LICENSE) © 2026 Dave Marquard. Modified by jimmyhartington (drop cap removed).
 <!-- nnw-theme-identity:end -->

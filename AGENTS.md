@@ -25,13 +25,13 @@ are untrusted executable inputs; browser checks stay loopback-only.
 ## Ember
 
 Ember is a **NetNewsWire article theme**. The shipped product is the bundle in
-`Ember.nnwtheme/` — three files:
+`Ember - No drop cap.nnwtheme/` — three files:
 
 | File | What it is |
 |------|-----------|
-| `Ember.nnwtheme/template.html` | The article scaffold. NNW fills `[[macro]]` placeholders (title, byline, dates, avatar, body). It also contains Ember's inline footnote-format adapter; themes cannot load a bundled `.js` file. |
-| `Ember.nnwtheme/stylesheet.css` | The whole theme. NNW loads its own `core.css` **first**, then this replaces the default stylesheet. |
-| `Ember.nnwtheme/Info.plist` | Theme name, identifier, author, version. |
+| `Ember - No drop cap.nnwtheme/template.html` | The article scaffold. NNW fills `[[macro]]` placeholders (title, byline, dates, avatar, body). It also contains Ember's inline footnote-format adapter; themes cannot load a bundled `.js` file. |
+| `Ember - No drop cap.nnwtheme/stylesheet.css` | The whole theme. NNW loads its own `core.css` **first**, then this replaces the default stylesheet. |
+| `Ember - No drop cap.nnwtheme/Info.plist` | Theme name, identifier, author, version. |
 
 Everything else is supporting material: `docs/` is the GitHub Pages site
 ([ember.marquard.org](https://ember.marquard.org), served from the `docs/` folder on
@@ -116,8 +116,8 @@ the other two:
 | Where | Form | Example |
 |-------|------|---------|
 | Git tag | `vMAJOR.MINOR` | `v2.2` |
-| `Ember.nnwtheme/Info.plist` → `Version` | a plain monotonic **integer**, +1 every release | `8` |
-| `Ember.nnwtheme/Info.plist` → `CFBundleShortVersionString` | the tag without its `v` | `2.2` |
+| `Ember - No drop cap.nnwtheme/Info.plist` → `Version` | a plain monotonic **integer**, +1 every release | `8` |
+| `Ember - No drop cap.nnwtheme/Info.plist` → `CFBundleShortVersionString` | the tag without its `v` | `2.2` |
 
 NetNewsWire compares that integer to decide whether an installed theme is
 out of date, so it must increase on every release regardless of how the tag
@@ -134,7 +134,7 @@ git push
 Then run **Actions → Publish theme** on GitHub with the tag `v2.2`, leaving the notes
 empty. Publishing is an external action: confirm with the user first. The workflow
 releases the default-branch head after the full check, refuses a reused tag or a
-Version that did not increase, attaches `Ember.nnwtheme.zip`, and writes the notes
+Version that did not increase, attaches `Ember - No drop cap.nnwtheme.zip`, and writes the notes
 from the commits since the last tag with git-cliff. Install links on the site and in
 the README point at `releases/latest`, and `docs/index.html` reads the current
 release from the GitHub API, so nothing else needs editing.
