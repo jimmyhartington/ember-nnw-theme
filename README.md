@@ -14,7 +14,7 @@ and full-bleed images. Designed for **macOS, iOS, and iPadOS**, with first-class
 and dark modes.
 
 <p align="center">
-  <img src="screenshots/theme-preview.png" width="720" alt="An article in Ember, split diagonally between light and dark mode: a bold headline, vermilion dateline, drop cap, and a photo of a Martian landscape">
+  <img src="screenshots/theme-preview.png" width="720" alt="An article in Ember, split diagonally between light and dark mode: a bold headline, vermilion dateline, a footnote marker, and a photo of a Martian landscape">
 </p>
 
 ## Install
