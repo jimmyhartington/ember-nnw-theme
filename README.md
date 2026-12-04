@@ -2,8 +2,8 @@
 > by Dave Marquard, who remains the author. [jimmyhartington](https://github.com/jimmyhartington)
 > is a contributor. The only design change is that **there is no drop cap**. The bundle is
 > renamed `Ember - No drop cap` (with its own `ThemeIdentifier`) so it installs next to the original
-> Ember. Everything else, and the [Apache License 2.0](LICENSE), is unchanged. The install
-> links and site below belong to the original project and install the original Ember.
+> Ember. Everything else, and the [Apache License 2.0](LICENSE), is unchanged. For the
+> original Ember, see [dave-atx/ember-nnw-theme](https://github.com/dave-atx/ember-nnw-theme).
 
 <!-- nnw-theme-identity:start -->
 # Ember - No drop cap — a NetNewsWire theme
@@ -13,25 +13,18 @@ fonts with a vermilion accent, big headline type, serif-italic captions,
 and full-bleed images. Designed for **macOS, iOS, and iPadOS**, with first-class light
 and dark modes.
 
-**→ [ember.marquard.org](https://ember.marquard.org)**
-
 <p align="center">
   <img src="screenshots/theme-preview.png" width="720" alt="An article in Ember, split diagonally between light and dark mode: a bold headline, vermilion dateline, drop cap, and a photo of a Martian landscape">
 </p>
 
 ## Install
 
-**One click.** On your Mac, iPhone, or iPad, open **[ember.marquard.org](https://ember.marquard.org)**
-and tap **Install in NetNewsWire**. NetNewsWire opens and offers to add Ember.
+Download the `.zip` from the
+[latest release](https://github.com/jimmyhartington/ember-nnw-theme/releases/latest)
+of this repository, under **Assets**, then:
 
-> The install button uses NetNewsWire's `netnewswire://theme/add` URL scheme. GitHub
-> strips custom-scheme links from rendered Markdown, so the working button lives on the
-> site rather than in this README.
-
-**Manually.** Download the latest [`Ember.nnwtheme.zip`](https://github.com/dave-atx/ember-nnw-theme/releases/latest):
-
-- **macOS** — unzip and double-click `Ember.nnwtheme`; confirm the install.
-- **iOS / iPadOS** — open the `.zip` and share it to NetNewsWire.
+- **macOS** — unzip and double-click `Ember - No drop cap.nnwtheme`; confirm the install.
+- **iOS / iPadOS** — open the `.zip` in Files and share it to NetNewsWire.
 
 Then choose **Ember - No drop cap** as your article theme in NetNewsWire's settings.
 
@@ -80,8 +73,7 @@ Ember - No drop cap.nnwtheme/
 └── stylesheet.css   the theme (self-contained; replaces the default)
 ```
 
-The `docs/` folder is the [project site](https://ember.marquard.org) served via GitHub
-Pages.
+The `docs/` folder is the original project's site source. It isn't published for this fork.
 
 ## Developing & testing
 
